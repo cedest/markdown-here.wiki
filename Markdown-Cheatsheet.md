@@ -5,6 +5,7 @@ Adam Pritchard edited this page on May 29, 2017 · 96 revisions
 This is intended as a quick reference and showcase. For more complete info, see John Gruber's original spec and the Github-flavored Markdown info page.
 
 Note that there is also a Cheatsheet specific to Markdown Here if that's what you're looking for. You can also check out more Markdown tools.
+
 Table of Contents
 
 Headers
@@ -19,6 +20,7 @@ Inline HTML
 Horizontal Rule
 Line Breaks
 YouTube Videos
+```
 Headers
 
 # H1
@@ -35,13 +37,13 @@ Alt-H1
 
 Alt-H2
 ------
-
-H1
-H2
-H3
-H4
-H5
-H6
+```
+# H1
+## H2
+### H3
+#### H4
+##### H5
+###### H6
 
 Alternatively, for H1 and H2, an underline-ish style:
 Alt-H1
@@ -63,10 +65,11 @@ Strong emphasis, aka bold, with asterisks or underscores.
 Combined emphasis with asterisks and underscores.
 
 Strikethrough uses two tildes. Scratch this.
-Lists
+
+# Lists
 
 (In this example, leading and trailing spaces are shown with with dots: ⋅)
-
+```
 1. First ordered list item
 2. Another item
 ⋅⋅* Unordered sub-list. 
@@ -83,29 +86,23 @@ Lists
 * Unordered list can use asterisks
 - Or minuses
 + Or pluses
+```
+1. First ordered list item
+2. Another item
+⋅⋅* Unordered sub-list. 
+1. Actual numbers don't matter, just that it's a number
+⋅⋅1. Ordered sub-list
+4. And another item.
 
-    First ordered list item
-    Another item
+⋅⋅⋅You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
 
-    Unordered sub-list.
+⋅⋅⋅To have a line break without a paragraph, you will need to use two trailing spaces.⋅⋅
+⋅⋅⋅Note that this line is separate, but within the same paragraph.⋅⋅
+⋅⋅⋅(This is contrary to the typical GFM line break behaviour, where trailing spaces are not required.)
 
-    Actual numbers don't matter, just that it's a number
-
-    Ordered sub-list
-
-    And another item.
-
-    You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
-
-    To have a line break without a paragraph, you will need to use two trailing spaces.
-    Note that this line is separate, but within the same paragraph.
-    (This is contrary to the typical GFM line break behaviour, where trailing spaces are not required.)
-
-    Unordered list can use asterisks
-
-    Or minuses
-
-    Or pluses
+* Unordered list can use asterisks
+- Or minuses
++ Or pluses
 
 Links
 
